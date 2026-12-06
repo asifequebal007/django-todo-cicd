@@ -2,7 +2,7 @@ FROM python:3.11-slim
 
 WORKDIR /data
 
-RUN pip install django==3.2
+RUN pip install django>=4.2
 
 COPY . .
 
