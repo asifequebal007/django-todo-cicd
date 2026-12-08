@@ -43,7 +43,7 @@ pipeline {
             }
         }
 
-        stage('running') {
+        stage('deploying') {
             steps {
                 echo 'This is deploying the code'
 
